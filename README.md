@@ -40,14 +40,20 @@ It answers out loud ("Sure, sir.") using the built-in Windows voice.
 
 ## Setup
 
-pip install -r requirements.txt
-python hand_tracking.py
+Install the libraries, then run the program:
+
+    pip install -r requirements.txt
+    python hand_tracking.py
+
 The first run downloads the hand model (hand_landmarker.task) next to the script. Press q in the camera window, close it, or say "shut down" to quit.
 
 ## Make it a normal app (optional)
 
-pip install pyinstaller
-pyinstaller --noconsole --name HandControl --add-data "hand_landmarker.task:." --collect-all mediapipe --collect-all speech_recognition --hidden-import mediapipe.tasks.c hand_tracking.py
+Install PyInstaller, then build the app:
+
+    pip install pyinstaller
+    pyinstaller --noconsole --name HandControl --add-data "hand_landmarker.task:." --collect-all mediapipe --collect-all speech_recognition --hidden-import mediapipe.tasks.c hand_tracking.py
+
 The app appears in dist/HandControl/. Keep the .exe inside its folder and make a shortcut to it.
 
 ## Files
