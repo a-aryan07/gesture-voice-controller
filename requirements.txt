@@ -1,0 +1,6 @@
+mediapipe
+opencv-python
+pyautogui
+pygetwindow
+SpeechRecognition
+pyaudio
